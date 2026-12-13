@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "95374357074",
+    "firebase_url": "https://baigiuxeiot-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "baigiuxeiot",
+    "storage_bucket": "baigiuxeiot.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:95374357074:android:2c4fa7df93a9e133cf258b",
+        "android_client_info": {
+          "package_name": "com.example.smartparking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGSbg7yAGuo5SSfnUa71lZ89rO-P9yjM4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
